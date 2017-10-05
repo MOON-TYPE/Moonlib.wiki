@@ -40,3 +40,4 @@
 [8]: https://github.com/MOON-TYPE/Moonlib/wiki/Vector3Tween
 [9]: https://github.com/MOON-TYPE/Moonlib/wiki/AES
 [10]: https://github.com/MOON-TYPE/Moonlib/wiki/Base64
+[11]: https://github.com/MOON-TYPE/Moonlib/wiki/MD5
