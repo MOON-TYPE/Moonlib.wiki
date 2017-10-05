@@ -10,3 +10,5 @@ Se instalara dentro de una carpeta denominada (/MoonAntonio/Moonlib), puedes cam
 # Dependencias
 
 Cada subcarpeta, es unidependiente, esto quiere decir que, por ejemplo, la carpeta de Encriptacion, no tiene ninguna dependencia que no sea la de su carpeta unica.
+
+[1]: https://github.com/MOON-TYPE/Moonlib/releases
