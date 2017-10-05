@@ -14,33 +14,33 @@
 
 ## Datos
 
-* [CSV][1]
+* [CSV][1] - Extension de datos para archivos CSV
 
 ## Genericas
 
-* [BoolEx][2]
+* [BoolEx][2] - Extensiones de bool.
 
-* [StringEx][3]
+* [StringEx][3] - Extensiones de string
 
-* [DebugEx][4] **-No terminada-**
+* [DebugEx][4] - Extensiones de Debug
 
 ## Tweens
 
-* [ColorTween][5]
+* [ColorTween][5] - Interpolaciones de color
 
-* [FloatTween][6]
+* [FloatTween][6] - Interpolaciones de float
 
-* [Vector2Tween][7]
+* [Vector2Tween][7] - Interpolaciones de vector2
 
-* [Vector3Tween][8]
+* [Vector3Tween][8] - Interpolaciones de vector3
 
 ## Encriptacion
 
-* [AES][9] **-Nuevo-**
+* [AES][9] - Cifrado simetrico
 
-* [Base64][10] **-Nuevo-**
+* [Base64][10] - Cifrado Rapido
 
-* [MD5][11] **-Nuevo-**
+* [MD5][11] - Cifrado comprobante
 
 
 
