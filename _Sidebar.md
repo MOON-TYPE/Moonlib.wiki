@@ -12,36 +12,37 @@
 
 * [API Reference](https://github.com/MOON-TYPE/Moonlib/wiki/API)
 
+---
+
 ## Datos
 
-* [CSV][1] - Extension de datos para archivos CSV
+* [CSV][1]
 
 ## Genericas
 
-* [BoolEx][2] - Extensiones de bool.
+* [BoolEx][2]
 
-* [StringEx][3] - Extensiones de string
+* [StringEx][3]
 
-* [DebugEx][4] - Extensiones de Debug
+* [DebugEx][4] **-No terminada-**
 
 ## Tweens
 
-* [ColorTween][5] - Interpolaciones de color
+* [ColorTween][5]
 
-* [FloatTween][6] - Interpolaciones de float
+* [FloatTween][6]
 
-* [Vector2Tween][7] - Interpolaciones de vector2
+* [Vector2Tween][7]
 
-* [Vector3Tween][8] - Interpolaciones de vector3
+* [Vector3Tween][8]
 
 ## Encriptacion
 
-* [AES][9] - Cifrado simetrico
+* [AES][9] **-Nuevo-**
 
-* [Base64][10] - Cifrado Rapido
+* [Base64][10] **-Nuevo-**
 
-* [MD5][11] - Cifrado comprobante
-
+* [MD5][11] **-Nuevo-**
 
 
 [1]: https://github.com/MOON-TYPE/Moonlib/wiki/CSV
@@ -54,4 +55,5 @@
 [8]: https://github.com/MOON-TYPE/Moonlib/wiki/Vector3Tween
 [9]: https://github.com/MOON-TYPE/Moonlib/wiki/AES
 [10]: https://github.com/MOON-TYPE/Moonlib/wiki/Base64
+[11]: https://github.com/MOON-TYPE/Moonlib/wiki/MD5  
 [11]: https://github.com/MOON-TYPE/Moonlib/wiki/MD5  
