@@ -8,9 +8,9 @@
 
 ## General
 
-* [Home](https://github.com/MOON-TYPE/Moonlib/wiki)
+* [Home](https://github.com/MOON-TYPE/Moonlib/wiki) * [API Reference](https://github.com/MOON-TYPE/Moonlib/wiki/API)
 
-* [API Reference](https://github.com/MOON-TYPE/Moonlib/wiki/API)
+
 
 ---
 
